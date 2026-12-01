@@ -12,7 +12,7 @@ Lido pela skill antes de todo carrossel. **Vem preenchido com a marca do ARCKHê
 - Guias grêÂ¡tis: pêÂ¡ginas do ARCKHê AI (cursos, guias, projetos).
 
 ## Visual
-- Fundo `#0c0c10`, têÂ­tulo Sora, corpo Inter, destaque amarelo `#FACC15` (kit ARCKHê-design).
+- Fundo `#0a0a14`, têÂ­tulo Sora, corpo Inter, destaque amarelo `#FACC15` (kit ARCKHê-design).
 - RobêÂ´ na arte = humanoide industrial tipo Tesla Optimus, com visor escuro. Nunca cartoon.
 - Luz neutra nas fotos; o êÂ¢mbar fica na luz de palco e no texto.
 

@@ -1,6 +1,6 @@
 # carrossel-ARCKHÉ
 
-[![carrossel-ARCKHÉ](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![carrossel-ARCKHÉ](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-carrossel-arckhe/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
@@ -10,7 +10,7 @@ carrossel-ARCKHÉ is a skill (a set of instructions and scripts) for Claude Code
 
 ## ðŸ“– User guide
 
-Full guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/
+Full guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-carrossel-arckhe/
 
 ## What it produces
 

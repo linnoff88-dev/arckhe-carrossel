@@ -1,17 +1,17 @@
-/* Carrossel ARCKH� �?" tema escuro, Sora nos títulos, Inter no corpo, amarelo #FACC15 */
+/* Carrossel ARCKH� �?" tema escuro, Sora nos títulos, Inter no corpo, amarelo #6C67BD */
 @font-face { font-family: Sora; font-weight: 100 800; src: url("{{FONTS}}/Sora.ttf"); }
 @font-face { font-family: Inter; font-weight: 400; src: url("{{FONTS}}/Inter-400.ttf"); }
 @font-face { font-family: Inter; font-weight: 500; src: url("{{FONTS}}/Inter-500.ttf"); }
 @font-face { font-family: Inter; font-weight: 700; src: url("{{FONTS}}/Inter-700.ttf"); }
 
 :root {
-  --bg: #0c0c10;
+  --bg: #0a0a14;
   --bg2: #15151c;
   --line: #2a2a35;
   --ink: #f5f5f7;
   --mute: #aab4c3;
-  --brand: #FACC15;
-  --brand-ink: #1a1206;
+  --brand: #6C67BD;
+  --brand-ink: #0a0a14;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { background: var(--bg); }
