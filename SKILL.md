@@ -1,16 +1,16 @@
 ---
-name: carrossel-ARCKHê
-description: Carrossel de Instagram e TikTok (imagens servem no Facebook) no padrêÂ£o ARCKHê ê¢â¬â escolhe o tema, escreve o roteiro (capa com nêÂºmero + 5ê¢â¬â10 slides de uma ideia cada + fecho "comenta PALAVRA" + 3 stories), gera a capa pelo Codex, renderiza 1080x1350 e 1080x1920, confere sozinho, mostra cada imagem a quem pediu e sêÂ³ posta no Metricool depois do OK. Gatilho: "carrossel", "faz um carrossel sobre X", "qual o prêÂ³ximo carrossel", "slides para o Instagram", "posta o carrossel".
+name: carrossel-ARCKHÉ
+description: Carrossel de Instagram e TikTok (imagens servem no Facebook) no padrêÂ£o ARCKHÉ ê¢â¬â escolhe o tema, escreve o roteiro (capa com nêÂºmero + 5ê¢â¬â10 slides de uma ideia cada + fecho "comenta PALAVRA" + 3 stories), gera a capa pelo Codex, renderiza 1080x1350 e 1080x1920, confere sozinho, mostra cada imagem a quem pediu e sêÂ³ posta no Metricool depois do OK. Gatilho: "carrossel", "faz um carrossel sobre X", "qual o prêÂ³ximo carrossel", "slides para o Instagram", "posta o carrossel".
 ---
 
-# carrossel-ARCKHê
+# carrossel-ARCKHÉ
 
 Leia `PERFIL.md` antes de tudo, toda vez. Escreva no idioma que ele indicar. Ele tem a marca, as contas, o tom e as **regras aprendidas** (cada correêÂ§êÂ£o do Nei vira uma linha lêÂ¡).
 
 ## Os 7 passos (sempre nesta ordem)
 
 ### 1. Tema
-- Se o usuêÂ¡rio (no ARCKHê, o Nei) jêÂ¡ deu o tema, use. Se perguntou "qual o prêÂ³ximo?", proponha 3 temas com o porquêÂª de cada:
+- Se o usuêÂ¡rio (no ARCKHÉ, o Nei) jêÂ¡ deu o tema, use. Se perguntou "qual o prêÂ³ximo?", proponha 3 temas com o porquêÂª de cada:
   - o que mais funcionou nos nossos posts (pergunte ou leia o relatêÂ³rio do muse-canais, se existir);
   - o que estêÂ¡ em alta hoje (radar-pautas, se existir);
   - perguntas que o pêÂºblico repete nos comentêÂ¡rios.
@@ -19,14 +19,14 @@ Leia `PERFIL.md` antes de tudo, toda vez. Escreva no idioma que ele indicar. Ele
 
 ### 2. Palavra e guia grêÂ¡tis
 - Escolha UMA palavra para o comentêÂ¡rio (3 a 14 letras, sem espaêÂ§o): ex. `AGENTE`, `PROMPT`.
-- O guia grêÂ¡tis êÂ© a pêÂ¡gina do ARCKHê AI sobre o assunto (curso, guia ou projeto que jêÂ¡ existe). Confira o link antes.
-- Se nêÂ£o existir pêÂ¡gina, avise o usuêÂ¡rio antes de usar a palavra (no ARCKHê, o projeto lead-comenta cria a pêÂ¡gina).
+- O guia grêÂ¡tis êÂ© a pêÂ¡gina do ARCKHÉ AI sobre o assunto (curso, guia ou projeto que jêÂ¡ existe). Confira o link antes.
+- Se nêÂ£o existir pêÂ¡gina, avise o usuêÂ¡rio antes de usar a palavra (no ARCKHÉ, o projeto lead-comenta cria a pêÂ¡gina).
 
 ### 3. Roteiro (`roteiro.json`)
-Crie a pasta `~/projetos/output/carrossel-ARCKHê/<AAAA-MM-DD>-<slug>/` e escreva o `roteiro.json` no formato de `exemplos/teste/roteiro.json`:
+Crie a pasta `~/projetos/output/carrossel-ARCKHÉ/<AAAA-MM-DD>-<slug>/` e escreva o `roteiro.json` no formato de `exemplos/teste/roteiro.json`:
 - **capa.titulo**: 4 linhas curtas, lêÂª como uma frase em voz alta, tem um **nêÂºmero**, cita o **assunto/ferramenta pelo nome** (nunca "sua IA"). `capa.destaque` = a palavra que fica amarela.
 - **slides** (5 a 10): `numero`, `titulo` (atêÂ© ~60 caracteres), `texto` (2ê¢â¬â3 frases, atêÂ© ~240 caracteres, `**negrito**` no trecho-chave), opcional `dados` (atêÂ© 2 caixas `{valor, rotulo}`), `print` (caminho de print real da ferramenta), `fonte` (obrigatêÂ³ria quando hêÂ¡ nêÂºmero).
-- **NêÂºmeros sêÂ³ checados hoje**, com fonte. Sem nêÂºmero inventado. Sem hype (ver `regras/texto.md` do ARCKHê-design).
+- **NêÂºmeros sêÂ³ checados hoje**, com fonte. Sem nêÂºmero inventado. Sem hype (ver `regras/texto.md` do ARCKHÉ-design).
 - **fecho**: têÂ­tulo com pergunta + texto curto; a palavra aparece grande.
 - **stories** (3): 1êÂº chama para o post (mostra a capa sozinho), 2êÂº pergunta algo ao pêÂºblico, 3êÂº repete a palavra.
 
@@ -62,7 +62,7 @@ Toda correêÂ§êÂ£o que o usuêÂ¡rio fizer: aplique E escreva como r
 scripts/publicar.sh <pasta>/slides <pasta>/legenda.txt ["AAAA-MM-DD HH:MM"]   # rascunho
 AO_VIVO=1 scripts/publicar.sh <pasta>/slides <pasta>/legenda.txt              # ao vivo
 ```
-PadrêÂ£o: Instagram + TikTok `ARCKHê.tds` pelo Metricool da conta linnoff88-dev (conector `metricool-linnoff88-dev`, sem chave de API). Outra conta: `REPO`, `CONECTOR` e `MARCA` (ver README).
+PadrêÂ£o: Instagram + TikTok `ARCKHÉ.tds` pelo Metricool da conta linnoff88-dev (conector `metricool-linnoff88-dev`, sem chave de API). Outra conta: `REPO`, `CONECTOR` e `MARCA` (ver README).
 Depois: anote a capa em `PERFIL.md ê¢â¬Âº êÂºltimas capas` e registre o post em `<pasta>/publicado.txt`.
 
 ## NêÂ£o fazer

@@ -1,8 +1,8 @@
-# CLAUDE.md ê¢â¬â carrossel-ARCKHê
+# CLAUDE.md ê¢â¬â carrossel-ARCKHÉ
 
-- Repo pêÂºblico `linnoff88-dev/carrossel-ARCKHê`; autor dos commits `linnoff88-dev <linnoff88-dev@gmail.com>`.
+- Repo pêÂºblico `linnoff88-dev/carrossel-ARCKHÉ`; autor dos commits `linnoff88-dev <linnoff88-dev@gmail.com>`.
 - Fluxo e regras: `SKILL.md`. Marca e regras aprendidas: `PERFIL.md`. Processo em passos: `README.md`.
-- SaêÂ­da dos carrossêÂ©is: `~/projetos/output/carrossel-ARCKHê/<data>-<slug>/`.
+- SaêÂ­da dos carrossêÂ©is: `~/projetos/output/carrossel-ARCKHÉ/<data>-<slug>/`.
 - Postar sêÂ³ com OK do Nei para aquele carrossel; padrêÂ£o rascunho. Sem API paga.
 - Mudou o fluxo ê¢â â atualizar a tabela "O processo, do inêÂ­cio ao fim" do README no mesmo commit.
 - Antes de push: `bash setup.sh` ê¢â â `SELFTEST PASS`.

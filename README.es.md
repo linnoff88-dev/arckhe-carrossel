@@ -1,12 +1,12 @@
-# carrossel-ARCKHê
+# carrossel-ARCKHÉ
 
-[![carrossel-ARCKHê](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-carrossel-arckhe/
+[![carrossel-ARCKHÉ](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-carrossel-arckhe/
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
 ## QuêÂ© es
 
-carrossel-ARCKHê es una skill (un conjunto de instrucciones y scripts) para Claude Code que crea carruseles para Instagram y TikTok; las mismas imêÂ¡genes sirven para Facebook. Es para quienes quieren publicar con frecuencia sin abrir un programa de diseêÂ±o. TêÂº das el tema; entrega la portada, de 5 a 10 diapositivas con una idea cada una, la diapositiva final con êÂ«comenta PALABRAêÂ» y 3 stories, todo en el tamaêÂ±o correcto. Antes de mostrarlo, comprueba si algêÂºn texto quedêÂ³ cortado o demasiado pequeêÂ±o. Para usarlo, necesitas un ordenador Linux o Mac (en Windows, mediante WSL, el Linux que funciona dentro de Windows) con Node.js, Python y Claude Code; para la portada con ilustraciêÂ³n, Codex con la sesiêÂ³n iniciada en tu cuenta de ChatGPT. Los textos se generan en portuguêÂ©s de forma predeterminada; el idioma se cambia en PERFIL.md.
+carrossel-ARCKHÉ es una skill (un conjunto de instrucciones y scripts) para Claude Code que crea carruseles para Instagram y TikTok; las mismas imêÂ¡genes sirven para Facebook. Es para quienes quieren publicar con frecuencia sin abrir un programa de diseêÂ±o. TêÂº das el tema; entrega la portada, de 5 a 10 diapositivas con una idea cada una, la diapositiva final con êÂ«comenta PALABRAêÂ» y 3 stories, todo en el tamaêÂ±o correcto. Antes de mostrarlo, comprueba si algêÂºn texto quedêÂ³ cortado o demasiado pequeêÂ±o. Para usarlo, necesitas un ordenador Linux o Mac (en Windows, mediante WSL, el Linux que funciona dentro de Windows) con Node.js, Python y Claude Code; para la portada con ilustraciêÂ³n, Codex con la sesiêÂ³n iniciada en tu cuenta de ChatGPT. Los textos se generan en portuguêÂ©s de forma predeterminada; el idioma se cambia en PERFIL.md.
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
@@ -27,16 +27,16 @@ GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
 Necesitas Linux o Mac con Node.js 18+, Python 3 (con Pillow: `python3 -m pip install pillow`) y Chromium (`npx playwright install chromium`; en Mac, basta con tener instalado Google Chrome). Para la portada con ilustraciêÂ³n: Codex CLI con la sesiêÂ³n iniciada en tu cuenta de ChatGPT (suscripciêÂ³n, sin clave de API).
 
 ```bash
-git clone https://github.com/linnoff88-dev/carrossel-ARCKHê ~/projetos/carrossel-ARCKHê
-cd ~/projetos/carrossel-ARCKHê
+git clone https://github.com/linnoff88-dev/carrossel-ARCKHÉ ~/projetos/carrossel-ARCKHÉ
+cd ~/projetos/carrossel-ARCKHÉ
 bash setup.sh                     # tem que terminar em SELFTEST PASS
 mkdir -p ~/.claude/skills
-ln -s "$PWD" ~/.claude/skills/carrossel-ARCKHê   # liga a skill no Claude Code
+ln -s "$PWD" ~/.claude/skills/carrossel-ARCKHÉ   # liga a skill no Claude Code
 ```
 
 Si no tienes Chromium en el ordenador: `npx playwright install chromium` (o, en Mac, `export CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"`).
 
-**Cambia la marca:** `PERFIL.md` viene con la marca de ARCKHê (@ARCKHê.tds, Nei Maldaner, hashtags). EdêÂ­talo antes del primer carrusel.
+**Cambia la marca:** `PERFIL.md` viene con la marca de ARCKHÉ (@ARCKHÉ.tds, Nei Maldaner, hashtags). EdêÂ­talo antes del primer carrusel.
 
 ## Usar
 
@@ -57,7 +57,7 @@ python3 scripts/capa.py meu/roteiro.json --estilo 3d --cena "..." # capa com art
 | # | Paso | Comando / quêÂ© sucede | QuiêÂ©n |
 |---|---|---|---|
 | 1 | Tema | Nei da el tema, o la skill propone 3 (lo que funcionêÂ³, lo que es tendencia, lo que la gente pregunta) | ê°Å¸Â§Â  |
-| 2 | Palabra + guêÂ­a gratis | una palabra para el comentario y la pêÂ¡gina de ARCKHê AI a la que dirige | ê°Å¸Â§Â  |
+| 2 | Palabra + guêÂ­a gratis | una palabra para el comentario y la pêÂ¡gina de ARCKHÉ AI a la que dirige | ê°Å¸Â§Â  |
 | 3 | Guion | `roteiro.json` (portada, 5ê¢â¬â10 diapositivas, cierre, 3 stories); 3 opciones de portada para que Nei elija | ê°Å¸Â§Â  |
 | 4 | Portada | `python3 scripts/capa.py <roteiro.json> --estilo ê¢â¬Â¦ --cena ê¢â¬Â¦` ê¢â â `capa.png` con el têÂ­tulo dibujado; revisar el texto | ê°Å¸Â¤â |
 | 5 | Renderizado | `node scripts/render.mjs <roteiro.json> <pasta>/slides` | ê¢Å¡â¢ê¯Â¸Â |
@@ -80,7 +80,7 @@ python3 scripts/capa.py meu/roteiro.json --estilo 3d --cena "..." # capa com art
 
 ## LêÂ­mites
 
-- **`publicar.sh` estêÂ¡ configurado para la cuenta de ARCKHê** (repo `linnoff88-dev/carrossel-ARCKHê`, conector `metricool-linnoff88-dev`, marca `ARCKHê.tds`). Para la tuya: crea el repositorio con `gh repo create carrossel-imagens --public --add-readme`, conecta Metricool con `claude mcp add --transport http --scope user metricool https://ai.metricool.com/mcp` (y `/mcp` para iniciar sesiêÂ³n) y ejecuta `export REPO=tu/carrossel-imagens CONECTOR=metricool MARCA=<marca>` antes de ejecutarlo (sirve tanto para el borrador como para `AO_VIVO=1`); necesitas haber iniciado sesiêÂ³n en `gh` y tener Metricool conectado a Claude Code (MCP).
+- **`publicar.sh` estêÂ¡ configurado para la cuenta de ARCKHÉ** (repo `linnoff88-dev/carrossel-ARCKHÉ`, conector `metricool-linnoff88-dev`, marca `ARCKHÉ.tds`). Para la tuya: crea el repositorio con `gh repo create carrossel-imagens --public --add-readme`, conecta Metricool con `claude mcp add --transport http --scope user metricool https://ai.metricool.com/mcp` (y `/mcp` para iniciar sesiêÂ³n) y ejecuta `export REPO=tu/carrossel-imagens CONECTOR=metricool MARCA=<marca>` antes de ejecutarlo (sirve tanto para el borrador como para `AO_VIVO=1`); necesitas haber iniciado sesiêÂ³n en `gh` y tener Metricool conectado a Claude Code (MCP).
 - **`publicar.sh` solo funciona en Linux o WSL** (usa el `date` de Linux); en Mac, publica las imêÂ¡genes manualmente.
 - **`publicar.sh` aêÂºn no se ha probado.** No se ha comprobado en Metricool el formato de carrusel con varias imêÂ¡genes ni el de story; el primer uso debe ser como borrador, con Nei revisando el planificador.
 - Las stories mediante Metricool requieren que la cuenta de Instagram sea profesional.
