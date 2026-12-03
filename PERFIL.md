@@ -17,7 +17,7 @@ Lido pela skill antes de todo carrossel. **Vem preenchido com a marca do ARCKHÉ
 - Luz neutra nas fotos; o êÂ¢mbar fica na luz de palco e no texto.
 
 ## Hashtags (atêÂ© 5)
-`#inteligenciaartificial #ia #ARCKHÉclub` + 2 do assunto.
+`#inteligenciaartificial #ia #ARCKHÉ AI` + 2 do assunto.
 
 ## êÅ¡ltimas capas (para nêÂ£o repetir cena/estilo)
 | data | tema | estilo | cena |
