@@ -11,7 +11,7 @@
     { "numero": 1, "titulo": "Relatório da semana", "texto": "Ele abre suas planilhas, compara com a semana anterior e escreve **o que subiu e o que caiu** em poucas linhas." },
     { "numero": 2, "titulo": "Responder quem pediu orçamento", "texto": "Lê a mensagem nova, entende o pedido e deixa **um rascunho de resposta** com seu link de agenda. Você só confere e envia." },
     { "numero": 3, "titulo": "Organizar notas fiscais", "texto": "Abre cada nota, copia valor, data e fornecedor para a planilha. **Só rascunho**: pagar continua sendo com você." },
-    { "numero": 4, "titulo": "Agendar em sistema antigo", "texto": "Se tem tela, o agente usa. Aquele portal velho do fornecedor **nêo precisa de integraçêo** para entrar na rotina." },
+    { "numero": 4, "titulo": "Agendar em sistema antigo", "texto": "Se tem tela, o agente usa. Aquele portal velho do fornecedor **não precisa de integração** para entrar na rotina." },
     { "numero": 5, "titulo": "Boas-vindas ao cliente novo", "texto": "Manda a mensagem de boas-vindas, cria a pasta do cliente e **monta a lista do que falta** para começar." },
     { "numero": 6, "titulo": "Achar a próxima tarefa chata", "texto": "Peça ao agente para listar o que você repete toda semana. **A primeira da lista** é a próxima que sai do seu prato." }
   ],

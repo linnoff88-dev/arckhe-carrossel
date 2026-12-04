@@ -2,13 +2,13 @@
 
 [![carrossel-ARCKHÉ](https://linnoff88-dev.github.io/arckhe-carrossel/guia/)](https://linnoff88-dev.github.io/arckhe-carrossel-arckhe/
 
-**ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Espaê±ol](README.es.md)**
 
 ## What it is
 
 carrossel-ARCKHÉ is a skill (a set of instructions and scripts) for Claude Code that creates Instagram and TikTok carousels; the same images also work for Facebook. Itâ€™s for anyone who wants to post regularly without opening a design program. You provide the topic; it delivers the cover, 5 to 10 slides with one idea each, a final slide with â€œcomment WORD,â€ and 3 stories, all in the right dimensions. Before showing them to you, it checks whether any text is cut off or too small. To use it, you need a Linux or Mac computer (on Windows, use WSL, the Linux environment that runs inside Windows) with Node.js, Python, and Claude Code; for an illustrated cover, you also need Codex signed in to your ChatGPT account. Text is in Portuguese by default; change the language in PERFIL.md.
 
-## ðŸ“– User guide
+## 📖 User guide
 
 Full guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-carrossel-arckhe/
 
@@ -52,18 +52,18 @@ python3 scripts/capa.py meu/roteiro.json --estilo 3d --cena "..." # cover with C
 
 ## The process, from start to finish
 
-ðŸ§  session with Nei Â· âš™ï¸ script Â· ðŸ¤– Codex/`claude -p` (subscription)
+🧠 session with Nei · âš™️ script · 🤖 Codex/`claude -p` (subscription)
 
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
-| 1 | Topic | Nei provides the topic, or the skill suggests 3 (what worked, whatâ€™s trending, what people ask) | ðŸ§  |
-| 2 | Word + free guide | a word for the comment and the ARCKHÉ AI page it links to | ðŸ§  |
-| 3 | Script | `roteiro.json` (cover, 5â€“10 slides, closing slide, 3 stories); 3 cover options for Nei to choose from | ðŸ§  |
-| 4 | Cover | `python3 scripts/capa.py <roteiro.json> --estilo â€¦ --cena â€¦` â†’ `capa.png` with the title drawn on it; check the text | ðŸ¤– |
-| 5 | Render | `node scripts/render.mjs <roteiro.json> <pasta>/slides` | âš™ï¸ |
-| 6 | Check | `python3 scripts/checa.py <pasta>/slides` (0 errors) + review the contact sheet | âš™ï¸ + ðŸ§  |
-| 7 | Approval | Nei approves; each correction becomes a rule in `PERFIL.md` | ðŸ§  |
-| 8 | Post | `scripts/publicar.sh <slides> <legenda.txt>` (draft) Â· `AO_VIVO=1 â€¦` (live) â†’ Metricool linnoff88-dev (Instagram + TikTok; Facebook manually) | ðŸ¤– |
+| 1 | Topic | Nei provides the topic, or the skill suggests 3 (what worked, whatâ€™s trending, what people ask) | 🧠 |
+| 2 | Word + free guide | a word for the comment and the ARCKHÉ AI page it links to | 🧠 |
+| 3 | Script | `roteiro.json` (cover, 5â€“10 slides, closing slide, 3 stories); 3 cover options for Nei to choose from | 🧠 |
+| 4 | Cover | `python3 scripts/capa.py <roteiro.json> --estilo â€¦ --cena â€¦` → `capa.png` with the title drawn on it; check the text | 🤖 |
+| 5 | Render | `node scripts/render.mjs <roteiro.json> <pasta>/slides` | âš™️ |
+| 6 | Check | `python3 scripts/checa.py <pasta>/slides` (0 errors) + review the contact sheet | âš™️ + 🧠 |
+| 7 | Approval | Nei approves; each correction becomes a rule in `PERFIL.md` | 🧠 |
+| 8 | Post | `scripts/publicar.sh <slides> <legenda.txt>` (draft) · `AO_VIVO=1 â€¦` (live) → Metricool linnoff88-dev (Instagram + TikTok; Facebook manually) | 🤖 |
 
 ## Files
 
@@ -71,7 +71,7 @@ python3 scripts/capa.py meu/roteiro.json --estilo 3d --cena "..." # cover with C
 |---|---|
 | `SKILL.md` | step-by-step instructions Claude follows |
 | `PERFIL.md` | branding, tone, hashtags, latest covers, and rules learned |
-| `scripts/render.mjs` | script â†’ PNGs (shrinks text down to 30% if needed and records it) |
+| `scripts/render.mjs` | script → PNGs (shrinks text down to 30% if needed and records it) |
 | `scripts/checa.py` | gate: dimensions, overflowing text, small text, word, hype, unsourced number |
 | `scripts/capa.py` | cover using Codex image_gen (subscription) |
 | `scripts/publicar.sh` | schedules in Metricool (draft by default; not yet tested) |
