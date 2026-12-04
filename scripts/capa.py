@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Gera a arte da capa pelo Codex (image_gen, assinatura) com o têÂ­tulo desenhado na imagem.
+"""Gera a arte da capa pelo Codex (image_gen, assinatura) com o título desenhado na imagem.
 
-Uso: python3 scripts/capa.py <roteiro.json> [--cena "descriêÂ§êÂ£o da cena"] [--estilo foto|3d|ilustracao]
+Uso: python3 scripts/capa.py <roteiro.json> [--cena "descrição da cena"] [--estilo foto|3d|ilustracao]
 Grava <pasta-do-roteiro>/capa.png (1080x1350) e atualiza capa.imagem no roteiro.
 Depois de gerar: CONFERIR o texto desenhado (a IA erra letra) e marcar "texto_conferido": true.
 """
@@ -13,18 +13,18 @@ import subprocess
 import sys
 from pathlib import Path
 
-# Luz NEUTRA (branco que parece branco); o amarelo ARCKHê fica sêÂ³ no texto desenhado (regra de 12/10/2026)
+# Luz NEUTRA (branco que parece branco); o amarelo ARCKHê fica só no texto desenhado (regra de 12/10/2026)
 ESTILOS = {
-    "foto": "fotografia realista com cara de foto de verdade, luz neutra de dia ou de estêÂºdio (branco que parece branco), fundo escuro, profundidade de campo rasa, um assunto grande",
-    "3d": "render 3D realista, materiais foscos e metal prateado ou grafite, luz neutra de estêÂºdio, fundo escuro, um assunto grande",
-    "ilustracao": "ilustraêÂ§êÂ£o editorial limpa, traêÂ§o firme, fundo escuro, cores neutras com um êÂºnico acento amarelo #FACC15",
+    "foto": "fotografia realista com cara de foto de verdade, luz neutra de dia ou de estúdio (branco que parece branco), fundo escuro, profundidade de campo rasa, um assunto grande",
+    "3d": "render 3D realista, materiais foscos e metal prateado ou grafite, luz neutra de estúdio, fundo escuro, um assunto grande",
+    "ilustracao": "ilustração editorial limpa, traço firme, fundo escuro, cores neutras com um único acento amarelo #FACC15",
 }
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("roteiro")
-    ap.add_argument("--cena", default="", help="o que aparece na imagem (sem o têÂ­tulo)")
+    ap.add_argument("--cena", default="", help="o que aparece na imagem (sem o título)")
     ap.add_argument("--estilo", default="foto", choices=ESTILOS)
     a = ap.parse_args()
 
@@ -40,23 +40,23 @@ def main():
     pasta = rp.parent / "capa-codex"
     pasta.mkdir(exist_ok=True)
     titulo = " / ".join(l.upper() for l in linhas)
-    pedido = f"""Gere UMA imagem com a ferramenta de geraêÂ§êÂ£o de imagem (image_gen) e salve nesta pasta como capa.png, formato RETRATO 4:5 (o maior tamanho disponêÂ­vel nessa proporêÂ§êÂ£o).
+    pedido = f"""Gere UMA imagem com a ferramenta de geração de imagem (image_gen) e salve nesta pasta como capa.png, formato RETRATO 4:5 (o maior tamanho disponível nessa proporção).
 
-êâ° a capa de um carrossel de Instagram do perfil {rot.get('conta', '')} (ARCKHÉê AI).
+É a capa de um carrossel de Instagram do perfil {rot.get('conta', '')} (ARCKHÉê AI).
 Cena: {cena}.
-Estilo: {ESTILOS[a.estilo]}. Nada de luz dourada, tom quente geral ou objetos dourados por toda a cena. Nada de robêÂ´ de desenho animado: se aparecer robêÂ´, êÂ© humanoide industrial liso tipo Tesla Optimus, com visor escuro na frente da cabeêÂ§a.
-TêÂ­tulo DESENHADO dentro da imagem, em caixa alta, fonte sans geomêÂ©trica bem pesada, branco, em exatamente estas linhas:
+Estilo: {ESTILOS[a.estilo]}. Nada de luz dourada, tom quente geral ou objetos dourados por toda a cena. Nada de robô de desenho animado: se aparecer robô, é humanoide industrial liso tipo Tesla Optimus, com visor escuro na frente da cabeça.
+Título DESENHADO dentro da imagem, em caixa alta, fonte sans geométrica bem pesada, branco, em exatamente estas linhas:
 {chr(10).join('  ' + l.upper() for l in linhas)}
 {f'A palavra "{destaque}" em amarelo #FACC15 e as outras em branco.' if destaque else ''}
-Termine a êÂºltima linha com uma seta para a direita (ê¢â â).
-O têÂ­tulo ocupa a metade de cima ou a metade de baixo, letras enormes (legêÂ­veis num celular em miniatura), sem cortar nenhuma letra, com margem de pelo menos 6% das bordas.
-Escreva o texto exatamente como acima, com acentos corretos, sem palavras extras, sem logotipo inventado, sem marca d'êÂ¡gua.
-NêÂ£o mexa em nenhum outro arquivo da pasta. Ao final, diga o nome do arquivo salvo.
+Termine a última linha com uma seta para a direita (→).
+O título ocupa a metade de cima ou a metade de baixo, letras enormes (legíveis num celular em miniatura), sem cortar nenhuma letra, com margem de pelo menos 6% das bordas.
+Escreva o texto exatamente como acima, com acentos corretos, sem palavras extras, sem logotipo inventado, sem marca d'água.
+Não mexa em nenhum outro arquivo da pasta. Ao final, diga o nome do arquivo salvo.
 """
     (pasta / "pedido.txt").write_text(pedido)
     env = dict(os.environ)
     env["PATH"] = f"{Path.home()}/.npm-global/bin:" + env.get("PATH", "")  # CLI novo antes do antigo em /usr/bin
-    print("Codex gerando a capa (pode levar alguns minutos)ê¢â¬Â¦", flush=True)
+    print("Codex gerando a capa (pode levar alguns minutos)…", flush=True)
     with open(pasta / "codex.log", "w") as lg:
         subprocess.run(["codex", "exec", "--skip-git-repo-check", "--dangerously-bypass-approvals-and-sandbox", "-"],
                        input=pedido, text=True, cwd=pasta, stdout=lg, stderr=subprocess.STDOUT, timeout=1800, env=env)
@@ -64,7 +64,7 @@ NêÂ£o mexa em nenhum outro arquivo da pasta. Ao final, diga o nome do arqui
     if not gerada.exists():
         cands = sorted(pasta.glob("*.png"), key=lambda p: p.stat().st_mtime)
         if not cands:
-            sys.exit(f"Codex nêÂ£o gerou a imagem (veja {pasta / 'codex.log'})")
+            sys.exit(f"Codex não gerou a imagem (veja {pasta / 'codex.log'})")
         gerada = cands[-1]
     final = rp.parent / "capa.png"
     if shutil.which("ffmpeg"):

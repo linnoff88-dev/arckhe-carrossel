@@ -1,6 +1,6 @@
 # carrossel-ARCKHÉ
 
-[![carrossel-ARCKHÉ](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-carrossel-arckhe/
+[![carrossel-ARCKHÉ](https://linnoff88-dev.github.io/arckhe-carrossel/guia/)](https://linnoff88-dev.github.io/arckhe-carrossel-arckhe/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
