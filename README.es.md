@@ -1,6 +1,6 @@
 # carrossel-ARCKHÉ
 
-[![carrossel-ARCKHÉ](guia/assets/banner-es.jpg)](https://inematds.github.io/carrossel-inema/guia/es/)
+[![carrossel-ARCKHÉ](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-carrossel/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ carrossel-ARCKHÉ es una skill (un conjunto de instrucciones y scripts) para Cla
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/carrossel-inema/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-carrossel/guia/es/**
 
 ## Qué se genera
 
