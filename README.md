@@ -57,7 +57,7 @@ python3 scripts/capa.py meu/roteiro.json --estilo 3d --cena "..." # capa com art
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
 | 1 | Tema | Nei dá o tema, ou a skill propõe 3 (o que funcionou, o que está em alta, o que perguntam) | 🧠 |
-| 2 | Palavra + guia grátis | uma palavra para o comentário e a página do https://linnoff88-dev.github.io/arckhe-carrossel que ela entrega | 🧠 |
+| 2 | Palavra + guia grátis | uma palavra para o comentário e a página do https://linnoff88-dev.github.io/arckhe-carrossel/ que ela entrega | 🧠 |
 | 3 | Roteiro | `roteiro.json` (capa, 5–10 slides, fecho, 3 stories); 3 opções de capa para o Nei escolher | 🧠 |
 | 4 | Capa | `python3 scripts/capa.py <roteiro.json> --estilo … --cena …` → `capa.png` com o título desenhado; conferir o texto | 🤖 |
 | 5 | Render | `node scripts/render.mjs <roteiro.json> <pasta>/slides` | ⚙️ |
