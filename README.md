@@ -27,7 +27,7 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 Precisa de Linux ou Mac com Node.js 18+, Python 3 (com Pillow: `python3 -m pip install pillow`) e um Chromium (`npx playwright install chromium`; no Mac, o Google Chrome instalado já serve). Para a capa com arte: Codex CLI logado na sua conta ChatGPT (assinatura, sem chave de API).
 
 ```bash
-git clone https://github.com/linnoff88-dev/carrossel-arckhe ~/projetos/carrossel-arckhe
+git clone https://github.com/linnoff88-dev/arckhe-carrossel-arckhe ~/projetos/carrossel-arckhe
 cd ~/projetos/carrossel-arckhe
 bash setup.sh                     # tem que terminar em SELFTEST PASS
 mkdir -p ~/.claude/skills

@@ -1,6 +1,6 @@
 # carrossel-ARCKHÉ
 
-[![carrossel-ARCKHÉ](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-carrossel/guia/es/)
+[![carrossel-ARCKHÉ](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-carrossel/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -27,7 +27,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 Necesitas Linux o Mac con Node.js 18+, Python 3 (con Pillow: `python3 -m pip install pillow`) y Chromium (`npx playwright install chromium`; en Mac, basta con tener instalado Google Chrome). Para la portada con ilustración: Codex CLI con la sesión iniciada en tu cuenta de ChatGPT (suscripción, sin clave de API).
 
 ```bash
-git clone https://github.com/inematds/carrossel-inema ~/projetos/carrossel-ARCKHÉ
+git clone https://github.com/linnoff88-dev/arckhe-carrossel-arckhe ~/projetos/carrossel-ARCKHÉ
 cd ~/projetos/carrossel-ARCKHÉ
 bash setup.sh                     # tem que terminar em SELFTEST PASS
 mkdir -p ~/.claude/skills
@@ -57,7 +57,7 @@ python3 scripts/capa.py meu/roteiro.json --estilo 3d --cena "..." # capa com art
 | # | Paso | Comando / qué sucede | Quién |
 |---|---|---|---|
 | 1 | Tema | Nei da el tema, o la skill propone 3 (lo que funcionó, lo que es tendencia, lo que la gente pregunta) | 🧠 |
-| 2 | Palabra + guía gratis | una palabra para el comentario y la página de linnoff88-dev.github.io/arckhe-carrossel a la que dirige | 🧠 |
+| 2 | Palabra + guía gratis | una palabra para el comentario y la página de https://linnoff88-dev.github.io/arckhe-carrossel/arckhe-carrossel a la que dirige | 🧠 |
 | 3 | Guion | `roteiro.json` (portada, 5–10 diapositivas, cierre, 3 stories); 3 opciones de portada para que Nei elija | 🧠 |
 | 4 | Portada | `python3 scripts/capa.py <roteiro.json> --estilo … --cena …` → `capa.png` con el título dibujado; revisar el texto | 🤖 |
 | 5 | Renderizado | `node scripts/render.mjs <roteiro.json> <pasta>/slides` | ⚙️ |

@@ -1,6 +1,6 @@
 # carrossel-ARCKHÉ
 
-[![carrossel-ARCKHÉ](https://linnoff88-dev.github.io/arckhe-carrossel/guia/)](https://linnoff88-dev.github.io/arckhe-carrossel-arckhe/
+[![carrossel-ARCKHÉ](https://linnoff88-dev.github.io/arckhe-carrossel/guia/)](https://linnoff88-dev.github.io/arckhe-carrossel/arckhe-carrossel-arckhe/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Espaê±ol](README.es.md)**
 
@@ -10,7 +10,7 @@ carrossel-ARCKHÉ is a skill (a set of instructions and scripts) for Claude Code
 
 ## 📖 User guide
 
-Full guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-carrossel-arckhe/
+Full guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-carrossel/arckhe-carrossel-arckhe/
 
 ## What it produces
 
@@ -27,7 +27,7 @@ Full guide (landing page + step-by-step instructions): **https://linnoff88-dev.g
 You need Linux or Mac with Node.js 18+, Python 3 (with Pillow: `python3 -m pip install pillow`), and Chromium (`npx playwright install chromium`; on Mac, installed Google Chrome works). For an illustrated cover: Codex CLI signed in to your ChatGPT account (subscription, no API key).
 
 ```bash
-git clone https://github.com/linnoff88-dev/carrossel-ARCKHÉ ~/projetos/carrossel-ARCKHÉ
+git clone https://github.com/linnoff88-dev/arckhe-carrossel/ ~/projetos/carrossel-ARCKHÉ
 cd ~/projetos/carrossel-ARCKHÉ
 bash setup.sh                     # must finish with SELFTEST PASS
 mkdir -p ~/.claude/skills
