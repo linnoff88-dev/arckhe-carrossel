@@ -1,4 +1,6 @@
 # carrossel-ARCKHÉ
+[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-carrossel/)
+
 
 [![carrossel-ARCKHÉ](https://linnoff88-dev.github.io/arckhe-carrossel/guia/)](https://linnoff88-dev.github.io/arckhe-carrossel/arckhe-carrossel-arckhe/
 
